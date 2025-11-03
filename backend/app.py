@@ -30,10 +30,11 @@ scaler = None
 
 if MODEL_PATH.exists() and keras:
     try:
-        model = keras.models.load_model(str(MODEL_PATH))
+        model = keras.models.load_model(str(MODEL_PATH), compile=False)
         logger.info("Model loaded successfully")
     except Exception as e:
         logger.error(f"Error loading model: {e}")
+        model = None
 
 if SCALER_PATH.exists():
     try:
@@ -41,6 +42,7 @@ if SCALER_PATH.exists():
         logger.info("Scaler loaded successfully")
     except Exception as e:
         logger.error(f"Error loading scaler: {e}")
+        scaler = None
 
 # Area and restaurant type mappings
 AREA_NAMES = [
