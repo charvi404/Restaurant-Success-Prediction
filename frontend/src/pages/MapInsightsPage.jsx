@@ -145,7 +145,7 @@ const MapInsightsPage = () => {
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="w-4 h-4 rounded-full bg-red-500"></div>
-                    <span className="text-sm text-gray-600">Low (<50%)</span>
+                    <span className="text-sm text-gray-600">Low (&lt;50%)</span>
                   </div>
                 </div>
               </CardContent>
